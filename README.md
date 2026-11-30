@@ -22,4 +22,4 @@
 <b> Connect with me: </b>
 
 <a href="https://www.linkedin.com/in/ilkay-sever-904b20100/"><img src="https://pngimg.com/uploads/linkedIn/linkedIn_PNG24.png" width="36" height="36"></a>&nbsp;&nbsp;
-<a href="https://medium.com/@ilkaysever"><img src= "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Medium_logo_Monogram.svg/195px-Medium_logo_Monogram.svg.png?20170829134410" width="36" height="36"></a>
+<a href="https://medium.com/@ilkaysever"><img src= "https://images.icon-icons.com/3041/PNG/512/medium_logo_icon_189223.png" width="36" height="36"></a>
